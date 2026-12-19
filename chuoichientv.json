@@ -15,207 +15,6 @@
       "grid_number": 2,
       "channels": [
         {
-          "id": "6b2446f609ffd9785418ad16",
-          "name": "Monterrey W vs América W",
-          "labels": [
-            {
-              "position": "bottom-center",
-              "text": "09h00",
-              "color": "#FF0000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-left",
-              "text": "Monterrey W",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-right",
-              "text": "América W",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            }
-          ],
-          "image": {
-            "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/thumbs/6b2446f609ffd9785418ad16.png",
-            "height": 360,
-            "width": 640,
-            "display": "cover"
-          },
-          "type": "single",
-          "display": "thumbnail-only",
-          "sources": [
-            {
-              "id": "src-6b2446f609ffd9785418ad16",
-              "name": "Chuối Chiên",
-              "contents": [
-                {
-                  "id": "c-6b2446f609ffd9785418ad16",
-                  "name": "Monterrey W vs América W",
-                  "streams": [
-                    {
-                      "id": "6b2446f609ffd9785418ad16_0",
-                      "name": "Chuối Nhỏ - HD1",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b2446f609ffd9785418ad16.json"
-                      }
-                    },
-                    {
-                      "id": "6b2446f609ffd9785418ad16_1",
-                      "name": "Chuối Nhỏ - HD2",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b2446f609ffd9785418ad16.json"
-                      }
-                    },
-                    {
-                      "id": "6b2446f609ffd9785418ad16_2",
-                      "name": "Chuối Nhỏ - FHD",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b2446f609ffd9785418ad16.json"
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "6b23c8b609ffd97854099df1",
-          "name": "Wellington Phoenix vs Auckland",
-          "labels": [
-            {
-              "position": "bottom-center",
-              "text": "11h00",
-              "color": "#FF0000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-left",
-              "text": "Wellington P..",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-right",
-              "text": "Auckland",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            }
-          ],
-          "image": {
-            "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/thumbs/6b23c8b609ffd97854099df1.png",
-            "height": 360,
-            "width": 640,
-            "display": "cover"
-          },
-          "type": "single",
-          "display": "thumbnail-only",
-          "sources": [
-            {
-              "id": "src-6b23c8b609ffd97854099df1",
-              "name": "Chuối Chiên",
-              "contents": [
-                {
-                  "id": "c-6b23c8b609ffd97854099df1",
-                  "name": "Wellington Phoenix vs Auckland",
-                  "streams": [
-                    {
-                      "id": "6b23c8b609ffd97854099df1_0",
-                      "name": "Chuối Lá - HD1",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b23c8b609ffd97854099df1.json"
-                      }
-                    },
-                    {
-                      "id": "6b23c8b609ffd97854099df1_1",
-                      "name": "Chuối Lá - HD2",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b23c8b609ffd97854099df1.json"
-                      }
-                    },
-                    {
-                      "id": "6b23c8b609ffd97854099df1_2",
-                      "name": "Chuối Lá - FHD",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b23c8b609ffd97854099df1.json"
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "6b23c8e5dccb79b1aa1ad9a9",
-          "name": "Hisamitsu Springs W vs Ageo W",
-          "labels": [
-            {
-              "position": "bottom-center",
-              "text": "11h00",
-              "color": "#FF0000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-left",
-              "text": "Hisamitsu Sp..",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-right",
-              "text": "Ageo W",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            }
-          ],
-          "image": {
-            "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/thumbs/6b23c8e5dccb79b1aa1ad9a9.png",
-            "height": 360,
-            "width": 640,
-            "display": "cover"
-          },
-          "type": "single",
-          "display": "thumbnail-only",
-          "sources": [
-            {
-              "id": "src-6b23c8e5dccb79b1aa1ad9a9",
-              "name": "Chuối Chiên",
-              "contents": [
-                {
-                  "id": "c-6b23c8e5dccb79b1aa1ad9a9",
-                  "name": "Hisamitsu Springs W vs Ageo W",
-                  "streams": [
-                    {
-                      "id": "6b23c8e5dccb79b1aa1ad9a9_0",
-                      "name": "Chuối Sấy - HD1",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b23c8e5dccb79b1aa1ad9a9.json"
-                      }
-                    },
-                    {
-                      "id": "6b23c8e5dccb79b1aa1ad9a9_1",
-                      "name": "Chuối Sấy - HD2",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b23c8e5dccb79b1aa1ad9a9.json"
-                      }
-                    },
-                    {
-                      "id": "6b23c8e5dccb79b1aa1ad9a9_2",
-                      "name": "Chuối Sấy - FHD",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b23c8e5dccb79b1aa1ad9a9.json"
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "6b23c8fc09141563f049cb38",
           "name": "Okayama Seagulls W vs Osaka Marvelous W",
           "labels": [
@@ -408,73 +207,6 @@
                       "name": "Chuối Già - FHD",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24481e09ffd9785418e20c.json"
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "6b24488d6789213585bd634b",
-          "name": "NEC Red Rockets W vs Astemo Rivale Ibaraki W",
-          "labels": [
-            {
-              "position": "bottom-center",
-              "text": "13h35",
-              "color": "#FF0000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-left",
-              "text": "NEC Red Rock..",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-right",
-              "text": "Astemo Rival..",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            }
-          ],
-          "image": {
-            "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/thumbs/6b24488d6789213585bd634b.png",
-            "height": 360,
-            "width": 640,
-            "display": "cover"
-          },
-          "type": "single",
-          "display": "thumbnail-only",
-          "sources": [
-            {
-              "id": "src-6b24488d6789213585bd634b",
-              "name": "Chuối Chiên",
-              "contents": [
-                {
-                  "id": "c-6b24488d6789213585bd634b",
-                  "name": "NEC Red Rockets W vs Astemo Rivale Ibaraki W",
-                  "streams": [
-                    {
-                      "id": "6b24488d6789213585bd634b_0",
-                      "name": "Chuối Lửa - HD1",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24488d6789213585bd634b.json"
-                      }
-                    },
-                    {
-                      "id": "6b24488d6789213585bd634b_1",
-                      "name": "Chuối Lửa - HD2",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24488d6789213585bd634b.json"
-                      }
-                    },
-                    {
-                      "id": "6b24488d6789213585bd634b_2",
-                      "name": "Chuối Lửa - FHD",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24488d6789213585bd634b.json"
                       }
                     }
                   ]
@@ -1128,21 +860,21 @@
                   "streams": [
                     {
                       "id": "6b24481e09ffd9785418e1f1_0",
-                      "name": "Chuối Kem - HD1",
+                      "name": "Chuối Nhỏ - HD1",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24481e09ffd9785418e1f1.json"
                       }
                     },
                     {
                       "id": "6b24481e09ffd9785418e1f1_1",
-                      "name": "Chuối Kem - HD2",
+                      "name": "Chuối Nhỏ - HD2",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24481e09ffd9785418e1f1.json"
                       }
                     },
                     {
                       "id": "6b24481e09ffd9785418e1f1_2",
-                      "name": "Chuối Kem - FHD",
+                      "name": "Chuối Nhỏ - FHD",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24481e09ffd9785418e1f1.json"
                       }
@@ -1221,73 +953,6 @@
           ]
         },
         {
-          "id": "6b24481e09ffd9785418e202",
-          "name": "Osasuna vs Villarreal",
-          "labels": [
-            {
-              "position": "bottom-center",
-              "text": "00h30",
-              "color": "#FF0000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-left",
-              "text": "Osasuna",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-right",
-              "text": "Villarr",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            }
-          ],
-          "image": {
-            "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/thumbs/6b24481e09ffd9785418e202.png",
-            "height": 360,
-            "width": 640,
-            "display": "cover"
-          },
-          "type": "single",
-          "display": "thumbnail-only",
-          "sources": [
-            {
-              "id": "src-6b24481e09ffd9785418e202",
-              "name": "Chuối Chiên",
-              "contents": [
-                {
-                  "id": "c-6b24481e09ffd9785418e202",
-                  "name": "Osasuna vs Villarreal",
-                  "streams": [
-                    {
-                      "id": "6b24481e09ffd9785418e202_0",
-                      "name": "Chuối Già - HD1",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24481e09ffd9785418e202.json"
-                      }
-                    },
-                    {
-                      "id": "6b24481e09ffd9785418e202_1",
-                      "name": "Chuối Già - HD2",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24481e09ffd9785418e202.json"
-                      }
-                    },
-                    {
-                      "id": "6b24481e09ffd9785418e202_2",
-                      "name": "Chuối Già - FHD",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24481e09ffd9785418e202.json"
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "6b24481e09ffd9785418e204",
           "name": "RB Leipzig vs Borussia Dortmund",
           "labels": [
@@ -1329,21 +994,21 @@
                   "streams": [
                     {
                       "id": "6b24481e09ffd9785418e204_0",
-                      "name": "Chuối Nhỏ - HD1",
+                      "name": "Chuối Già - HD1",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24481e09ffd9785418e204.json"
                       }
                     },
                     {
                       "id": "6b24481e09ffd9785418e204_1",
-                      "name": "Chuối Nhỏ - HD2",
+                      "name": "Chuối Già - HD2",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24481e09ffd9785418e204.json"
                       }
                     },
                     {
                       "id": "6b24481e09ffd9785418e204_2",
-                      "name": "Chuối Nhỏ - FHD",
+                      "name": "Chuối Già - FHD",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b24481e09ffd9785418e204.json"
                       }
@@ -1690,73 +1355,6 @@
           ]
         },
         {
-          "id": "6b2448bd94a128cfe352c87c",
-          "name": "Denso Airybees W vs Kurobe Aqua Fairies W",
-          "labels": [
-            {
-              "position": "bottom-center",
-              "text": "11h00",
-              "color": "#FF0000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-left",
-              "text": "Denso Airybe..",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-right",
-              "text": "Kurobe Aqua ..",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            }
-          ],
-          "image": {
-            "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/thumbs/6b2448bd94a128cfe352c87c.png",
-            "height": 360,
-            "width": 640,
-            "display": "cover"
-          },
-          "type": "single",
-          "display": "thumbnail-only",
-          "sources": [
-            {
-              "id": "src-6b2448bd94a128cfe352c87c",
-              "name": "Chuối Chiên",
-              "contents": [
-                {
-                  "id": "c-6b2448bd94a128cfe352c87c",
-                  "name": "Denso Airybees W vs Kurobe Aqua Fairies W",
-                  "streams": [
-                    {
-                      "id": "6b2448bd94a128cfe352c87c_0",
-                      "name": "Chuối Lửa - HD1",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b2448bd94a128cfe352c87c.json"
-                      }
-                    },
-                    {
-                      "id": "6b2448bd94a128cfe352c87c_1",
-                      "name": "Chuối Lửa - HD2",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b2448bd94a128cfe352c87c.json"
-                      }
-                    },
-                    {
-                      "id": "6b2448bd94a128cfe352c87c_2",
-                      "name": "Chuối Lửa - FHD",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b2448bd94a128cfe352c87c.json"
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "6b2448df4e1257d539c10ba9",
           "name": "Okayama Seagulls W vs Osaka Marvelous W",
           "labels": [
@@ -1798,21 +1396,21 @@
                   "streams": [
                     {
                       "id": "6b2448df4e1257d539c10ba9_0",
-                      "name": "Chuối Kem - HD1",
+                      "name": "Chuối Lửa - HD1",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b2448df4e1257d539c10ba9.json"
                       }
                     },
                     {
                       "id": "6b2448df4e1257d539c10ba9_1",
-                      "name": "Chuối Kem - HD2",
+                      "name": "Chuối Lửa - HD2",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b2448df4e1257d539c10ba9.json"
                       }
                     },
                     {
                       "id": "6b2448df4e1257d539c10ba9_2",
-                      "name": "Chuối Kem - FHD",
+                      "name": "Chuối Lửa - FHD",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b2448df4e1257d539c10ba9.json"
                       }
