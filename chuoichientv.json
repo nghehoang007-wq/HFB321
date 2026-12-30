@@ -15,207 +15,6 @@
       "grid_number": 2,
       "channels": [
         {
-          "id": "6b33720c09ffd97854d4800b",
-          "name": "Brisbane Roar FC W vs Perth Glory FC W",
-          "labels": [
-            {
-              "position": "bottom-center",
-              "text": "12h50",
-              "color": "#FF0000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-left",
-              "text": "Brisbane Roa..",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-right",
-              "text": "Perth Glory ..",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            }
-          ],
-          "image": {
-            "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/thumbs/6b33720c09ffd97854d4800b.png",
-            "height": 360,
-            "width": 640,
-            "display": "cover"
-          },
-          "type": "single",
-          "display": "thumbnail-only",
-          "sources": [
-            {
-              "id": "src-6b33720c09ffd97854d4800b",
-              "name": "Chuối Chiên",
-              "contents": [
-                {
-                  "id": "c-6b33720c09ffd97854d4800b",
-                  "name": "Brisbane Roar FC W vs Perth Glory FC W",
-                  "streams": [
-                    {
-                      "id": "6b33720c09ffd97854d4800b_0",
-                      "name": "Chuối Tây - HD1",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d4800b.json"
-                      }
-                    },
-                    {
-                      "id": "6b33720c09ffd97854d4800b_1",
-                      "name": "Chuối Tây - HD2",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d4800b.json"
-                      }
-                    },
-                    {
-                      "id": "6b33720c09ffd97854d4800b_2",
-                      "name": "Chuối Tây - FHD",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d4800b.json"
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "6b33720c09ffd97854d4800e",
-          "name": "Ayutthaya PK vs Ratchaburi",
-          "labels": [
-            {
-              "position": "bottom-center",
-              "text": "15h00",
-              "color": "#FF0000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-left",
-              "text": "Ayutthaya PK",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-right",
-              "text": "Ratchaburi",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            }
-          ],
-          "image": {
-            "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/thumbs/6b33720c09ffd97854d4800e.png",
-            "height": 360,
-            "width": 640,
-            "display": "cover"
-          },
-          "type": "single",
-          "display": "thumbnail-only",
-          "sources": [
-            {
-              "id": "src-6b33720c09ffd97854d4800e",
-              "name": "Chuối Chiên",
-              "contents": [
-                {
-                  "id": "c-6b33720c09ffd97854d4800e",
-                  "name": "Ayutthaya PK vs Ratchaburi",
-                  "streams": [
-                    {
-                      "id": "6b33720c09ffd97854d4800e_0",
-                      "name": "Chuối Lửa - HD1",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d4800e.json"
-                      }
-                    },
-                    {
-                      "id": "6b33720c09ffd97854d4800e_1",
-                      "name": "Chuối Lửa - HD2",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d4800e.json"
-                      }
-                    },
-                    {
-                      "id": "6b33720c09ffd97854d4800e_2",
-                      "name": "Chuối Lửa - FHD",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d4800e.json"
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "6b33720c09ffd97854d48005",
-          "name": "Brisbane Roar vs Perth Glory",
-          "labels": [
-            {
-              "position": "bottom-center",
-              "text": "15h40",
-              "color": "#FF0000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-left",
-              "text": "Brisbane Roar",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            },
-            {
-              "position": "top-right",
-              "text": "Perth Glory",
-              "color": "#80000000",
-              "text_color": "#FFFFFF"
-            }
-          ],
-          "image": {
-            "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/thumbs/6b33720c09ffd97854d48005.png",
-            "height": 360,
-            "width": 640,
-            "display": "cover"
-          },
-          "type": "single",
-          "display": "thumbnail-only",
-          "sources": [
-            {
-              "id": "src-6b33720c09ffd97854d48005",
-              "name": "Chuối Chiên",
-              "contents": [
-                {
-                  "id": "c-6b33720c09ffd97854d48005",
-                  "name": "Brisbane Roar vs Perth Glory",
-                  "streams": [
-                    {
-                      "id": "6b33720c09ffd97854d48005_0",
-                      "name": "Chuối Chao - HD1",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d48005.json"
-                      }
-                    },
-                    {
-                      "id": "6b33720c09ffd97854d48005_1",
-                      "name": "Chuối Chao - HD2",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d48005.json"
-                      }
-                    },
-                    {
-                      "id": "6b33720c09ffd97854d48005_2",
-                      "name": "Chuối Chao - FHD",
-                      "remote_data": {
-                        "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d48005.json"
-                      }
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
           "id": "6b33720c09ffd97854d48006",
           "name": "Chiangrai United vs Port FC",
           "labels": [
@@ -458,21 +257,21 @@
                   "streams": [
                     {
                       "id": "6b33720c09ffd97854d4800f_0",
-                      "name": "Chuối Tây - HD1",
+                      "name": "Chuối Chao - HD1",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d4800f.json"
                       }
                     },
                     {
                       "id": "6b33720c09ffd97854d4800f_1",
-                      "name": "Chuối Tây - HD2",
+                      "name": "Chuối Chao - HD2",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d4800f.json"
                       }
                     },
                     {
                       "id": "6b33720c09ffd97854d4800f_2",
-                      "name": "Chuối Tây - FHD",
+                      "name": "Chuối Chao - FHD",
                       "remote_data": {
                         "url": "https://raw.githubusercontent.com/nghehoang007-wq/HFB321/main/stream/6b33720c09ffd97854d4800f.json"
                       }
